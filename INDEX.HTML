@@ -1,0 +1,107 @@
+
+    margin-bottom: 1rem;
+}
+
+li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* ===== MULTIMEDIA ===== */
+.imagen-contenedor {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.imagen-contenedor img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.descripcion-imagen {
+    margin-top: 0.8rem;
+    color: #64748b;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+.video-contenedor {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.explicacion-multimedia {
+    background-color: #eff6ff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #3b82f6;
+    margin-top: 1.5rem;
+}
+
+/* ===== METACOGNICIÓN ===== */
+.bloque-preguntas {
+    background-color: #f8fafc;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid #2563eb;
+}
+
+.bloque-preguntas strong {
+    color: #1e40af;
+}
+
+code {
+    background-color: #e2e8f0;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .listas-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 0.5rem;
+    }
+
+    nav a {
+        padding: 0.4rem 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
